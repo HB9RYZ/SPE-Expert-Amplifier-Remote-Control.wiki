@@ -1,1 +1,1 @@
-Welcome to the fhnw-remotepa wiki!
+**Welcome to the our SPE Expert Remote wiki!**
