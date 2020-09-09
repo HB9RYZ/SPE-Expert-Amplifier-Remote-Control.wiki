@@ -1,4 +1,4 @@
-**Welcome to our SPE Expert Remote PA wiki!**
+**Welcome to our SPE Expert Remote PA wiki!**<br>
 For our remote DX station in the Swiss Alps we were looking for a simple, stable and reliable solution to remotely control our Expert 1.3k power amplifier for two users at the same time.<br>
 Info about the Remote DX Station: [HB9RYZ](http://www.hb9ryz.ch/remote-dx-station/index.html)<br>
 
