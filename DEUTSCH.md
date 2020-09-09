@@ -1,5 +1,5 @@
 **Willkommen auf unserem SPE Expert Remote PA wiki!**<br>
-Für unsere Remote DX-Station in den Schweizer Alpen suchten wir eine einfache, stabile und zuverlässige Lösung um unsere Expert 1.3k Endstufe "remote" zu steuern und dies für zwei Benutzer gleichzeitig.
+Für unsere Remote DX-Station in den Schweizer Alpen suchten wir eine einfache, stabile und zuverlässige Lösung um unsere Expert 1.3k Endstufe **"remote"** zu steuern und dies für zwei Benutzer gleichzeitig.
 Infos zur Remote DX-Station: [HB9RYZ](http://www.hb9ryz.ch/remote-dx-station/index.html)<br>
 
 Leider wurden wir auf dem gesamten Funkamateur-Markt keine Lösung, welche unsere Anforderungen zu 100% erfüllten. So entschiedne wir uns im Oktober 2019 eine eigene Lösung auf Basis eines Raspberry Pi entwickeln zu lassen.>br>
