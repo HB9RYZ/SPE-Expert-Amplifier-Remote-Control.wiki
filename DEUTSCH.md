@@ -8,7 +8,7 @@ Wir konnten zwei Studenten der Fachhochschule Nordwestschweiz motivieren dieses 
 
 Die neu entwickelte Lösung erfüllte unsere Anforderungen zu unserer vollen Zufriedenheit.<br>
 
-Wir freuen uns, wenn Ihr diese Lösung für Eure SPE Expert Endstufe einsetzt und uns Eure Erfahrungen mitteilt.<br>
+Wir freuen uns, wenn Ihr unsere Lösung für Eure SPE Expert Endstufe einsetzt und uns Eure Erfahrungen mitteilt.<br>
 
 Beste 73 de HB9RYZ und HB9CQK
 Wolfgang & Frédéric
