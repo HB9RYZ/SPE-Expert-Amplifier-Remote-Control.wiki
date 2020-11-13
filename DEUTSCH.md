@@ -4,7 +4,7 @@ Infos zur Remote DX-Station: [HB9RYZ](http://www.hb9ryz.ch/remote-dx-station/ind
 
 Leider fanden wir auf dem gesamten Funkamateur-Markt keine Lösung, welche unsere Anforderungen zu 100% erfüllt. So entschieden wir uns im Oktober 2019 eine eigene Lösung auf Basis eines **Raspberry Pi** entwickeln zu lassen.<br>
 
-Wir konnten zwei Studenten der Fachhochschule Nordwestschweiz motivieren dieses Projekt in Rahmen ihrer Masterarbeit im März 2020 zu starten. In den Monaten März bis September wurde die Lösung entwickelt und programmiert. Am 7. September 2020 wurde uns die finale Projekt-Arbeit (Lösung) in Form der Abschluss-Präsentation vorgestellt.<br>
+Wir konnten zwei Studenten der Fachhochschule Nordwestschweiz motivieren dieses Projekt in Rahmen ihrer Bachelor-Arbeit im März 2020 zu starten. In den Monaten März bis September wurde die Lösung entwickelt und programmiert. Am 7. September 2020 wurde uns die finale Projekt-Arbeit (Lösung) in Form der Abschluss-Präsentation vorgestellt.<br>
 
 Die neu entwickelte Lösung erfüllte unsere Anforderungen zu unserer vollen Zufriedenheit.<br>
 
